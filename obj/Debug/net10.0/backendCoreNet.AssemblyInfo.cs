@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("backendCoreNet")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b487f1180fbf5383219b014742cb9be18b006597")]
 [assembly: System.Reflection.AssemblyProductAttribute("backendCoreNet")]
 [assembly: System.Reflection.AssemblyTitleAttribute("backendCoreNet")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
