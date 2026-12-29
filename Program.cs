@@ -32,6 +32,7 @@ builder.Services.AddScoped<IEmailService, EmailService>();
 builder.Services.AddScoped<IMenuService, MenuService>();
 builder.Services.AddScoped<ISubMenuService, SubMenuService>();
 builder.Services.AddScoped<IAccessService, AccessService>();
+builder.Services.AddScoped<IUserService, UserService>();  
 
 // Baca pengaturan JWT langsung (dibutuhkan untuk menyusun aturan pemeriksaan token)
 var jwt = builder.Configuration.GetSection("Jwt").Get<JwtSettings>()

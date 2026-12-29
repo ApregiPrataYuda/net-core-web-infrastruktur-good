@@ -133,3 +133,4 @@ C:\Project .net Core\backendCoreNet\obj\Debug\net10.0\refint\backendCoreNet.dll
 C:\Project .net Core\backendCoreNet\obj\Debug\net10.0\backendCoreNet.pdb
 C:\Project .net Core\backendCoreNet\obj\Debug\net10.0\backendCoreNet.genruntimeconfig.cache
 C:\Project .net Core\backendCoreNet\obj\Debug\net10.0\ref\backendCoreNet.dll
+C:\Project .net Core\backendCoreNet\obj\Debug\net10.0\backendCoreNet.sourcelink.json

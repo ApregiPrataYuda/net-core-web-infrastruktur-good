@@ -54,10 +54,11 @@ public class PermissionFilter : IAsyncAuthorizationFilter
         }
 
         // 2. Cari baris hak user ini untuk submenu dengan url tersebut
+        //    ToLower() di kedua sisi: "/api/Users" di database tetap cocok dengan "/api/users" di kode
         var access = await _db.AccessSubMenus
             .AsNoTracking()                      // Hanya dibaca, tidak perlu dilacak
             .Where(a => a.UserId == userId
-                        && a.SubMenu!.Url == _url
+                        && a.SubMenu!.Url.ToLower() == _url
                         && a.SubMenu.DeletedAt == null
                         && a.SubMenu.IsActive)
             .FirstOrDefaultAsync();
